@@ -17,7 +17,7 @@ app.use(cors({
         if(!origin) return callback(null, true);
         // Allow these origins
         const allowedOrigins = [
-            'https://your-app-name.vercel.app',
+            'https://loan-apppp.vercel.app',
             'http://localhost:5173'
         ];
         if(allowedOrigins.indexOf(origin) === -1) {
